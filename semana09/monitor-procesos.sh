@@ -34,6 +34,16 @@ ps -p "$PID" -o pid,stat,cmd
 jobs -l
 echo ""
 
+echo "=== Terminacion en dos etapas ==="
+kill -TERM "$PID" || true
+sleep 1
 
-#Se agrega el matar el proceso kill porque no deja ver y entra en un blule infinito que solo se sale con shift+C
-kill = "$PID"
+if kill -0 "$PID" 2>/dev/null; then
+    kill -KILL "$PID"
+    echo "No respondio a SIGTERM: se envio SIGKILL"
+else
+    echo "Termino correctamente con SIGTERM"
+fi
+
+echo ""
+echo "Monitoreo completado."
