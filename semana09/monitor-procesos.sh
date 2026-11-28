@@ -11,3 +11,6 @@ echo "=== Monitor de procesos ==="
 echo "Usuario: $USER"
 echo "Fecha: $(date)"
 echo ""
+
+echo "=== Procesos del usuario ordenados por %CPU ==="
+ps -u "$USER" --sort=-%cpu
