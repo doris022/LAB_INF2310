@@ -23,5 +23,17 @@ echo ""
 
 echo "=== Conteo por estado ==="
 # La primera letra de STAT es el estado: R, S, D, T o Z
-ps -u "$USER" -o stat | tail -n +2 |cut -c1 | sort | uniq -c
+ps -u "$USER" -o stat | tail -n +2 | cut -c1 | sort | uniq -c
 echo ""
+
+echo "=== Proceso de prueba ==="
+sleep 600 &
+PID=$!
+echo "Proceso de prueba lanzado con PID=$PID"
+ps -p "$PID" -o pid,stat,cmd
+jobs -l
+echo ""
+
+
+#Se agrega el matar el proceso kill porque no deja ver y entra en un blule infinito que solo se sale con shift+C
+kill = "$PID"
