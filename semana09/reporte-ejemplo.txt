@@ -1,0 +1,43 @@
+=== Monitor de procesos ===
+Usuario: doris
+Fecha: sáb 28 nov 2026 22:39:53 -04
+
+=== Procesos del usuario ordenados por %CPU ===
+    PID STAT %CPU %MEM COMMAND
+   3558 R+    100  0.0 ps
+   1498 Ssl   7.5  5.1 gnome-shell
+   3006 Ssl   0.7  3.6 nautilus
+   3299 Sl    0.7  3.6 papers
+   3164 Sl    0.5  2.8 ptyxis
+   3447 Sl    0.5  2.3 gjs
+   1891 Sl    0.1  0.4 ibus-extension-
+   1246 Ss    0.1  0.1 systemd
+   1700 Ssl   0.0  0.1 ibus-daemon
+   1291 S<sl  0.0  0.2 wireplumber
+   1285 S     0.0  0.0 dbus-broker
+   1288 S<sl  0.0  0.1 pipewire
+   1941 Ssl   0.0  0.4 xdg-desktop-por
+   3145 S     0.0  0.3 python3
+   2043 Sl    0.0  0.0 ibus-engine-sim
+   2530 Sl    0.0  0.4 snapd-desktop-i
+   1899 SNsl  0.0  0.3 localsearch-3
+   1772 Sl    0.0  0.7 evolution-alarm
+   2378 Sl    0.0  1.2 mutter-x11-fram
+
+=== Proceso de mayor consumo ===
+   1498 gnome-shell      7.5
+
+=== Conteo por estado ===
+      2 R
+     88 S
+
+=== Proceso de prueba ===
+Proceso de prueba lanzado con PID=3572
+    PID STAT CMD
+   3572 R+   sleep 600
+[1]+  3572 Ejecutando                 sleep 600 &
+
+=== Terminacion en dos etapas ===
+Termino correctamente con SIGTERM
+
+Monitoreo completado.
