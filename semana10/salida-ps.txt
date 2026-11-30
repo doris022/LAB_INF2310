@@ -1,0 +1,132 @@
+Explorador del sistema...
+
+=== /etc ===
+/etc guarda la configuracion del sistema en texto plano.
+
+Name              Length LastWriteTime
+----              ------ -------------
+alsa                     13/10/2026 8:57:14
+alternatives             13/10/2026 9:00:44
+apm                      13/10/2026 8:56:45
+apparmor                 13/10/2026 8:56:29
+apparmor.d               13/10/2026 9:00:44
+apport                   13/10/2026 8:59:09
+apt                      21/11/2026 18:13:29
+avahi                    13/10/2026 8:58:44
+bash_completion.d        21/11/2026 19:37:30
+binfmt.d                 2/10/2026 13:35:38
+
+
+--------------------------------------------------
+
+=== /var ===
+/var guarda datos que cambian: registros, colas y caches.
+
+Name    Length LastWriteTime
+----    ------ -------------
+backups        29/11/2026 19:26:44
+cache          21/11/2026 19:26:08
+crash          29/11/2026 16:14:15
+lib            21/11/2026 19:37:30
+local          8/10/2026 11:18:54
+lock           13/10/2026 8:54:57
+log            29/11/2026 16:12:16
+mail           13/10/2026 8:54:57
+metrics        13/10/2026 8:58:38
+opt            13/10/2026 8:54:57
+
+
+--------------------------------------------------
+
+===  / home  ===
+-
+
+--------------------------------------------------
+
+=== /bin ===
+/bin contiene los programas esenciales del sistema.
+
+Name               Length LastWriteTime
+----               ------ -------------
+X11                       9/9/2026 16:31:10
+[                  28     25/8/2026 7:23:05
+3cpio              709512 5/2/2026 5:55:13
+aa-enabled         14720  5/10/2026 19:35:10
+aa-exec            14720  5/10/2026 19:35:10
+aa-features-abi    14720  5/10/2026 19:35:10
+aconnect           22992  7/10/2026 14:56:00
+acpidbg            1078   6/11/2026 5:01:56
+add-apt-repository 25004  4/9/2026 13:51:46
+addr2line          26     10/9/2026 9:44:45
+
+
+--------------------------------------------------
+
+=== /tmp ===
+/tmp contiene archivos temporales que se borran al reiniciar.
+
+Name                                                                                  Length LastWriteTime
+----                                                                                  ------ -------------
+snap-private-tmp                                                                             29/11/2026 18:00:17
+systemd-private-ba2750bf2ea0432ba51e4077f900abae-chrony.service-A8JZIv                       29/11/2026 16:09:14
+systemd-private-ba2750bf2ea0432ba51e4077f900abae-colord.service-0Y0Pnw                       29/11/2026 16:09:21
+systemd-private-ba2750bf2ea0432ba51e4077f900abae-fwupd.service-Ao8wgC                        29/11/2026 16:57:16
+systemd-private-ba2750bf2ea0432ba51e4077f900abae-ModemManager.service-jMgHJ3                 29/11/2026 16:09:15
+systemd-private-ba2750bf2ea0432ba51e4077f900abae-NetworkManager.service-GmiiKt               29/11/2026 16:09:14
+systemd-private-ba2750bf2ea0432ba51e4077f900abae-polkit.service-TGezRM                       29/11/2026 16:09:14
+systemd-private-ba2750bf2ea0432ba51e4077f900abae-power-profiles-daemon.service-EZE9Gz        29/11/2026 16:09:24
+systemd-private-ba2750bf2ea0432ba51e4077f900abae-switcheroo-control.service-PD90XJ           29/11/2026 16:09:14
+systemd-private-ba2750bf2ea0432ba51e4077f900abae-systemd-logind.service-r1C78o               29/11/2026 16:09:14
+
+
+--------------------------------------------------
+
+=== /proc ===
+/proc es virtual: el kernel genera su contenido al leerlo.
+
+Name  Length LastWriteTime
+----  ------ -------------
+1            29/11/2026 16:09:06
+10           29/11/2026 16:09:07
+1008         29/11/2026 16:09:16
+10098        29/11/2026 19:52:55
+1043         29/11/2026 16:09:15
+10710        29/11/2026 20:38:32
+1082         29/11/2026 16:09:16
+11039        29/11/2026 20:38:32
+1142         29/11/2026 16:09:15
+1168         29/11/2026 16:09:16
+
+
+--------------------------------------------------
+
+=== Descubrimiento ===
+Cmdlets con el sustantivo Item:
+
+Name        Source
+----        ------
+Clear-Item  Microsoft.PowerShell.Management
+Copy-Item   Microsoft.PowerShell.Management
+Get-Item    Microsoft.PowerShell.Management
+Invoke-Item Microsoft.PowerShell.Management
+Move-Item   Microsoft.PowerShell.Management
+New-Item    Microsoft.PowerShell.Management
+Remove-Item Microsoft.PowerShell.Management
+Rename-Item Microsoft.PowerShell.Management
+Set-Item    Microsoft.PowerShell.Management
+
+
+Sintesis de la ayuda de Get-ChildItem:
+
+Name     : Get-ChildItem
+Synopsis : 
+           Get-ChildItem [[-Path] <string[]>] [[-Filter] <string>] [-Include <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint>] [-Force] [-Name] [-Attributes <FlagsExpression[FileAttributes]>] [-FollowSymlink] [-Directory] [-File] [-Hidden] [-ReadOnly] [-System] [<CommonParameters>]
+           
+           Get-ChildItem [[-Filter] <string>] -LiteralPath <string[]> [-Include <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint>] [-Force] [-Name] [-Attributes <FlagsExpression[FileAttributes]>] [-FollowSymlink] [-Directory] [-File] [-Hidden] [-ReadOnly] [-System] [<CommonParameters>]
+           
+
+
+Cantidad de elementos en /etc:
+233
+
+Exploracion completada.
