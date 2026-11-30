@@ -1,16 +1,13 @@
 <#
 .SYNOPSIS
 Explorador del sistema escrito en PowerShell.
-
 .DESCRIPTION
 Recorre seis directorios de la jerarquía del sistema y muestra, para cada uno,
 su función y un listado de su contenido.
-
 Autor: Doris Carmen Poma Flores
 Fecha: 2026-11-29
 Uso: pwsh ./explorar-sistema.ps1
 #>
-
 Write-Output "Explorador del sistema..."
 Write-Output ""
 
@@ -43,4 +40,18 @@ Show-Seccion -Path "/bin" -Desc "/bin contiene los programas esenciales del sist
 Show-Seccion -Path "/tmp" -Desc "/tmp contiene archivos temporales que se borran al reiniciar."
 Show-Seccion -Path "/proc" -Desc "/proc es virtual: el kernel genera su contenido al leerlo."
 
+Write-Output "=== Descubrimiento ==="
+
+Write-Output "Cmdlets con el sustantivo Item:"
+Get-Command -Noun Item |
+    Select-Object Name, Source | Format-Table -AutoSize | Out-String | Write-Output
+
+Write-Output "Sintesis de la ayuda de Get-ChildItem:"
+Get-Help Get-ChildItem |
+    Select-Object Name, Synopsis | Format-List | Out-String | Write-Output
+
+Write-Output "Cantidad de elementos en /etc:"
+(Get-ChildItem -LiteralPath /etc -ErrorAction SilentlyContinue).Count
+
+Write-Output ""
 Write-Output "Exploracion completada."
