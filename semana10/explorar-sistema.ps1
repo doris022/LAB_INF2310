@@ -22,7 +22,7 @@ function Get-DirInfo {
 }
 
 function Show-Seccion {
-    param (
+    param ( 
         [string]$Path,
         [string]$Desc
     )
